@@ -28,6 +28,8 @@ Privacy: accounts are created by an admin; there are no default credentials and 
   <Requires>Your comics or manga as .cbz / .zip or non-solid .cbr / .rar archives in a share. Solid archives (including every .cb7 / .7z) are listed but cannot be read yet.</Requires>
   <License>MIT</License>
   <Changes>
+### 2026-11-20
+- MangaPixer 1.53.1: on iPad and iPhone, the Home Screen app no longer shows the blurred "glass" band over the top of the screen since the iPadOS / iOS 26 update (reader and library).
 ### 2026-11-11
 - MangaPixer 1.53.0: shared ratings (an average across users, off until an admin turns it on), Recommended for you and More like this, your own score on MyAnimeList / MangaUpdates, What's new after an update, calmer and higher-contrast screens, and fixes (Back after a menu, loading and error states). One database migration (runs on its own at start-up). Tracker sync asks for consent again. Your score is sent only if you turn that on; nothing else new leaves your server.
 ### 2026-11-09
