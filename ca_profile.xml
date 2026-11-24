@@ -1,13 +1,14 @@
 <CommunityApplications>
   <Profile>
-Unraid templates for [MangaPixer](https://github.com/dixit92/mangapixer), a self-hosted, folder-native comic and manga server with a fast web reader.
+Unraid templates for [MangaPixer](https://mangapixer.com/), a self-hosted, folder-native comic and manga server with a fast web reader.
 
-- **Install:** search for MangaPixer in Apps, or see the [Unraid install guide](https://github.com/dixit92/mangapixer/blob/main/docs/install-unraid.md).
-- **Documentation:** [docs](https://github.com/dixit92/mangapixer/tree/main/docs), including [How MangaPixer works](https://github.com/dixit92/mangapixer/blob/main/docs/how-it-works.md).
-- **Support:** the [Unraid forum support thread](https://forums.unraid.net/topic/200672-support-dixit92-mangapixer-folder-native-comic-manga-server/), or open an issue on the [MangaPixer repository](https://github.com/dixit92/mangapixer/issues).
+- **Install:** search for MangaPixer in Apps, or see the [Unraid install guide](https://mangapixer.com/install-unraid/).
+- **Documentation:** [mangapixer.com](https://mangapixer.com/), including [How MangaPixer works](https://mangapixer.com/how-it-works/).
+- **Source &amp; releases:** [GitHub](https://github.com/dixit92/mangapixer).
+- **Support:** the [Unraid forum support thread](https://forums.unraid.net/topic/200672-support-dixit92-mangapixer-folder-native-comic-manga-server/), or open an issue on [GitHub](https://github.com/dixit92/mangapixer/issues).
   </Profile>
   <Icon>https://raw.githubusercontent.com/dixit92/unraid-templates/main/icon.png</Icon>
-  <WebPage>https://github.com/dixit92/mangapixer</WebPage>
+  <WebPage>https://mangapixer.com</WebPage>
   <Forum>https://forums.unraid.net/topic/200672-support-dixit92-mangapixer-folder-native-comic-manga-server/</Forum>
   <DonateLink>https://ko-fi.com/smitdixit</DonateLink>
   <DonateText>Support MangaPixer on Ko-fi</DonateText>

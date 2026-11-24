@@ -8,64 +8,62 @@
   <Privileged>false</Privileged>
   <Icon>https://raw.githubusercontent.com/dixit92/unraid-templates/main/icon.png</Icon>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <Overview>MangaPixer is a self-hosted comic and manga server with a fast web reader for desktop, tablet and phone. It is folder-native: point it at your existing folders of .cbz and .cbr archives and it shows them exactly as they are organized on disk - no renaming, no metadata to curate, and your media is only ever read.
+  <Overview>MangaPixer is a self-hosted, multi-user comic and manga server with a fast web reader for desktop, tablet, and phone. It is folder-native: point it at your existing folders of .cbz and .cbr archives and browse them exactly as organized on disk - no renaming, no forced structure, and your media is only ever read.
 
-Reading: per-user reading progress and read marks, continue reading and new-chapter rows, single, double-page and vertical (webtoon) reading with right-to-left support, favorites, ratings (shareable as a server average once an admin allows it), recommendations worked out on your server, search, private libraries, and server-side image resizing that keeps line art and screentones clean on every screen.
-
-Series information (optional): descriptions, authors, covers, volumes and which volumes or chapters you are missing come from ComicInfo.xml inside your archives and, only if an admin turns it on, from MangaUpdates, MangaDex, AniList, the Grand Comics Database (comics and graphic novels) and Wikipedia (volume lists). An Info panel shows each folder's creators, magazine, publisher, year, genres and type as clickable tags that open every work carrying them. Community scores from MangaUpdates, MangaDex and (only while an admin allows MyAnimeList under Trackers) MyAnimeList are shown with their source.
-
-Tracker sync (optional): once an admin allows it, each user can connect their own MyAnimeList or MangaUpdates account and have their reading progress sent there while they read. Each user can also keep their own score there in step with their rating here (off by default). A Tracking page shows every tracked series side by side.
-
-Other apps: an admin can create API tokens so another app on your network (such as MangaList) can read the series information and, if allowed, ask for a library scan after it adds files.
-
-Privacy: accounts are created by an admin; there are no default credentials and no telemetry, and nothing leaves your server until an admin turns on an optional internet feature (the update check, series information or tracker sync).</Overview>
+• Reading: single, double-page (with spread shift), and vertical webtoon modes with right-to-left support, per-user progress, Continue reading and New chapters rows, favorites, ratings, on-server recommendations, typo-tolerant search, private libraries, and clean server-side downscaling plus client-side FSR 1 / Anime4K upscaling.
+• Series information (optional, off by default): reads embedded ComicInfo.xml locally and can optionally link series to MangaUpdates, MangaDex, AniList, Grand Comics Database, and Wikipedia for descriptions, covers, clickable tags, missing volume/chapter tracking, and community scores.
+• Tracker sync (optional, off by default): users can connect their own MyAnimeList or MangaUpdates accounts to sync reading progress and (opt-in) scores while they read.
+• Companion apps: scoped API tokens let local tools (such as MangaList) read stored series metadata and request library scans.
+• Privacy first: no default credentials, no telemetry, and nothing leaves your server until an admin enables an optional internet feature.</Overview>
   <Support>https://forums.unraid.net/topic/200672-support-dixit92-mangapixer-folder-native-comic-manga-server/</Support>
   <Project>https://github.com/dixit92/mangapixer</Project>
   <TemplateURL>https://raw.githubusercontent.com/dixit92/unraid-templates/main/templates/mangapixer.xml</TemplateURL>
-  <ReadMe>https://raw.githubusercontent.com/dixit92/mangapixer/main/docs/install-unraid.md</ReadMe>
-  <Category>MediaServer:Books</Category>
-  <ExtraSearchTerms>manga comics comic reader webtoon manhwa cbz cbr yacreader</ExtraSearchTerms>
+  <ReadMe>https://mangapixer.com/install-unraid/</ReadMe>
+  <Category>MediaServer:Books MediaApp:Books</Category>
+  <ExtraSearchTerms>manga comics comic reader webtoon manhwa manhua graphic novel doujinshi cbz cbr zip rar comicinfo mangadex mangaupdates myanimelist yacreader books selfhosted</ExtraSearchTerms>
   <Requires>Your comics or manga as .cbz / .zip or non-solid .cbr / .rar archives in a share. Solid archives (including every .cb7 / .7z) are listed but cannot be read yet.</Requires>
   <License>MIT</License>
+  <DonateLink>https://ko-fi.com/smitdixit</DonateLink>
+  <DonateText>Support MangaPixer on Ko-fi</DonateText>
   <Changes>
-### 2026-11-24
-- MangaPixer 1.54.0: community scores from MangaUpdates, MangaDex and MyAnimeList on the series page (and in Recommended for you); jump back in the reader after a slider, bookmark or Home / End jump, and a touch the system takes over (the iPad swipe up) no longer moves your place; reorder the home page; fixes (the Shared ratings switch, a chapter in the wrong estimated volume, What's new per version). Three database migrations (run on their own at start-up). Admins: web lookups pause after the update until you accept the two new consent texts in Metadata Manager > Settings (MangaDex statistics and the MyAnimeList score are new requests).
-### 2026-11-20
-- MangaPixer 1.53.1: on iPad and iPhone, the Home Screen app no longer shows the blurred "glass" band over the top of the screen since the iPadOS / iOS 26 update (reader and library).
-### 2026-11-11
-- MangaPixer 1.53.0: shared ratings (an average across users, off until an admin turns it on), Recommended for you and More like this, your own score on MyAnimeList / MangaUpdates, What's new after an update, calmer and higher-contrast screens, and fixes (Back after a menu, loading and error states). One database migration (runs on its own at start-up). Tracker sync asks for consent again. Your score is sent only if you turn that on; nothing else new leaves your server.
-### 2026-11-09
-- MangaPixer 1.52.0: rate any series or archive from half a star to five stars (private to your account; sort and filter by your rating, search rating:4); on phones the Back gesture closes an open menu, sheet or dialog and stays on the page; easier tapping on touch screens; a page that sometimes failed to load when asked for twice at once is fixed. One database migration (runs on its own at start-up). Ratings never leave your server; nothing new leaves your server.
-### 2026-11-07
-- MangaPixer 1.51.0: Favorites sort by Recently read, get an A-Z jump rail and can be grouped by library; a short number finds v12 / ch12 / ep3; automatic matching knows authors by their stored pen names; on phones and tablets every control is easier to tap, phones held sideways keep the sidebar narrow, and the select bar is one row; a rare crash when a cached page vanished is fixed. No database migration. Nothing new leaves your server.
-### 2026-11-01
-- MangaPixer 1.50.1: on a phone the library's top bar fits again - View, Filter and Select show only their icons, the library or folder name has its own row, and no icon is drawn across its button's border. Nothing else changes.
-### 2026-10-29
-- MangaPixer 1.50.0: the Favorites page gets the library view's card and list views, sizes, sorts and filters; search finds words split between a file and its folders (berserk 12 finds Berserk/Vol 12), leaves out -words and matches 6 to 006; files found outside their folder show the series folder on a second line; quick results on the desktop Search page; scrolling up after a date jump; a switch for backup compression; archives no longer stay pending after a large scan. One small database migration.
-### 2026-10-28
-- MangaPixer 1.49.0: search finds every word in any order, ignores accents and punctuation, forgives a typo, and lists names before paths; quick results appear as you type (series, folders, archives, creators, tags); a Tags row from MangaUpdates categories and ComicInfo tags, with tags you can combine or leave out; the letter jump bar stays under filters and gets bracket letters for doujin folders and date chips, plus a scrub strip on phones; database backups are compressed; lower memory use. The image is now also on Docker Hub (dixit92/mangapixer), so Community Applications shows its last update. Nothing new leaves your server.
-### 2026-10-26
-- MangaPixer 1.48.0: favorites show your reading state (Read / Reading, also for a whole folder) on the Favorites page and the home row, and a folder can be starred from inside it; in vertical (webtoon) reading the left and right edges run the full height of the screen; card size and list columns are kept per device; on a phone the folder bar's buttons are centred. Private libraries stay hidden under Incognito in more places (the jump bar, a library's Info panel, the Tracking page), and new automatic tests check who may see what on every page. Nothing new leaves your server.
-### 2026-10-19
-- MangaPixer 1.45.0: a new Info panel with clickable tags (creators, magazines, publishers, year, genres) and an admin-only search for an artist on MangaUpdates by a folder's name; with Automatic matching on, new chapters are noticed sooner (MangaDex is asked for the latest chapter of linked series by their record ids, and MangaUpdates' public list of the day's releases is read). The web-lookups consent text is now version 7: an admin accepts it again before fetching resumes. Overview: the tags.
-### 2026-10-15
-- Overview: split into short paragraphs; tracker sync with your own MyAnimeList or MangaUpdates account (MangaPixer 1.43.0; off until an admin allows it, and each user connects their own account).
-### 2026-10-12
-- Changes: MangaDex can be the series record of a series MangaUpdates does not list - in Identify, or proposed for review by Automatic matching (MangaPixer 1.42.0; both consents ask again); the Overview is unchanged - it names the providers, not each kind of request.
-### 2026-10-09
-- Changes: artists' other names from MangaUpdates, only when an admin asks (MangaPixer 1.38.0); the Overview is unchanged - it names the providers, not each kind of request.
-### 2026-10-07
-- Overview: an API token can also be allowed to ask for a library scan (MangaPixer 1.36.0); nothing new leaves your server.
-### 2026-10-03
-- Overview: read-only API tokens let another app on your network (such as MangaList) read the series information (MangaPixer 1.33.0); nothing new leaves your server on its own.
-### 2026-10-02
-- Overview: comics and graphic novels from the Grand Comics Database and volume lists from Wikipedia (MangaPixer 1.32.0; off until an admin turns them on), part of what may leave your server.
-### 2026-10-01
-- Overview: optional series information from MangaUpdates, MangaDex and AniList (off until an admin turns it on), and what leaves your server.
-### 2026-09-23
-- Listed in Community Applications. Release notes: https://github.com/dixit92/mangapixer/releases
+### 2026-11-24 (1.54.0)
+- Community scores from MangaUpdates, MangaDex, and MyAnimeList on the series page and in Recommended for you.
+- Reader: jump back after a slider, bookmark, or Home/End jump; system gestures (such as iPad swipe-up) no longer change your place.
+- Reorderable Home page rows, plus fixes for the Shared ratings switch, estimated volumes, and What's new.
+- Automatic DB migrations (3) run on start-up.
+- **Admin action:** web lookups pause after updating until you accept the updated consent texts in Metadata Manager &gt; Settings.
+
+### 2026-11-20 (1.53.1)
+- Fixed the blurred glass band over the top of the screen in the iPadOS / iOS 26 Home Screen web app (reader and library).
+
+### 2026-11-11 (1.53.0)
+- Shared ratings (server average, opt-in by admin), Recommended for you, and More like this (computed locally).
+- Optional score sync with MyAnimeList / MangaUpdates, What's new modal after updates, and higher-contrast UI refresh.
+- Automatic DB migration (1) runs on start-up.
+- **Admin action:** tracker sync asks for consent again; scores are only sent if a user turns that on.
+
+### 2026-11-09 (1.52.0)
+- Half-star to 5-star personal ratings (sort, filter, and search with rating:4); Back gesture closes menus/dialogs on phones.
+- Automatic DB migration (1) runs on start-up. Nothing new leaves your server.
+
+### 2026-11-07 (1.51.0)
+- Favorites: sort by Recently read, A-Z jump rail, and Group by library; short-number search matches v12 / ch12 / ep3.
+- Automatic matching recognizes authors' stored pen names; improved touch targets and landscape phone layout.
+
+### 2026-11-01 (1.50.1)
+- Fixed phone library top bar layout (icon-only View/Filter/Select buttons and dedicated title row).
+
+### 2026-10-29 (1.50.0)
+- Favorites gets card/list views, sizing sliders, sorts, and filters; search matches words split across folder and file names plus -exclusions and 6 -&gt; 006.
+- Quick results on desktop Search, scroll-up after date jumps, and a backup compression toggle.
+
+### 2026-10-28 (1.49.0)
+- Typo-tolerant multi-word search with quick results while typing, combinable Tags, filtered jump bar with date chips and phone scrub strip, compressed DB backups, and lower memory usage.
+- Image is now mirrored to Docker Hub (dixit92/mangapixer) so Community Applications displays its last update.
+
+Full release history: https://github.com/dixit92/mangapixer/releases
   </Changes>
-  <Date>2026-10-19</Date>
+  <Date>2026-11-24</Date>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/home-desktop.jpg</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/reader-desktop-double-page.jpg</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/docs-library-folder.png</Screenshot>
@@ -74,7 +72,7 @@ Privacy: accounts are created by an admin; there are no default credentials and 
   <PostArgs></PostArgs>
   <Config Name="Web UI Port" Target="8080" Default="6266" Mode="tcp" Description="Host port for the web UI. The server listens on 8080 inside the container." Type="Port" Display="always" Required="true" Mask="false">6266</Config>
   <Config Name="Appdata" Target="/config" Default="/mnt/user/appdata/MangaPixer" Mode="rw" Description="Where MangaPixer keeps its database, backups, thumbnails and page cache. Back this folder up." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/MangaPixer</Config>
-  <Config Name="Media" Target="/media/manga" Default="" Mode="ro" Description="A share with your comics or manga, mounted read-only (for example /mnt/user/Manga). For more shares, use Add another Path with a sibling container path such as /media/comics, read-only - never mount one share inside another. In the web app, register each one as a library (for example /media/manga)." Type="Path" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Media" Target="/media/manga" Default="" Mode="ro" Description="Read-only mount for your comics or manga share (e.g. /mnt/user/Manga). For more shares, use Add another Path with a sibling container path such as /media/comics (read-only) - never nest one share inside another. Register each path as a library in the web UI." Type="Path" Display="always" Required="true" Mask="false"></Config>
   <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID that owns the appdata folder (99 = nobody on most Unraid systems; check with ls -ln /mnt/user/appdata)." Type="Variable" Display="always" Required="false" Mask="false">99</Config>
   <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID that owns the appdata folder (100 = users on most Unraid systems)." Type="Variable" Display="always" Required="false" Mask="false">100</Config>
   <Config Name="Data Root" Target="MangaPixer__Storage__DataRoot" Default="/config/data" Mode="" Description="Database, sign-in keys, logs, backups and thumbnails, inside the appdata folder. Leave as is." Type="Variable" Display="advanced" Required="false" Mask="false">/config/data</Config>
