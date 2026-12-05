@@ -26,6 +26,12 @@
   <DonateLink>https://ko-fi.com/smitdixit</DonateLink>
   <DonateText>Support MangaPixer on Ko-fi</DonateText>
   <Changes>
+### 2026-12-05 (1.55.0)
+- Recommended for you answers quickly again after changes in libraries you cannot see; More like this now also works for series without metadata (same folder first, then the same library).
+- Reader: a page that fails to load shows a message with Retry instead of a broken image.
+- Higher-contrast status text, Material-style admin controls, and the app's own violet for buttons and switches.
+- Updated image and archive libraries (Magick.NET / ImageMagick, SharpCompress). No DB migration; nothing to accept.
+
 ### 2026-11-24 (1.54.0)
 - Community scores from MangaUpdates, MangaDex, and MyAnimeList on the series page and in Recommended for you.
 - Reader: jump back after a slider, bookmark, or Home/End jump; system gestures (such as iPad swipe-up) no longer change your place.
@@ -63,7 +69,7 @@
 
 Full release history: https://github.com/dixit92/mangapixer/releases
   </Changes>
-  <Date>2026-11-24</Date>
+  <Date>2026-12-05</Date>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/home-desktop.jpg</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/reader-desktop-double-page.jpg</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/dixit92/mangapixer/main/assets/screenshots/docs-library-folder.png</Screenshot>
